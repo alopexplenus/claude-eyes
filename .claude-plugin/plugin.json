@@ -1,0 +1,8 @@
+{
+  "name": "eyes-mascot",
+  "version": "0.1.0",
+  "description": "A skin for Claude Code: replaces the welcome mascot with a blinking pair of grayscale block eyes",
+  "author": { "name": "alopexplenus" },
+  "repository": "https://github.com/alopexplenus/claude-eyes",
+  "types": "./types/index.d.ts"
+}

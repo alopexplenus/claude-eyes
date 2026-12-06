@@ -1,0 +1,11 @@
+{
+  "name": "eyes-mascot",
+  "owner": { "name": "alopexplenus" },
+  "plugins": [
+    {
+      "name": "eyes-mascot",
+      "source": "./",
+      "description": "A skin for Claude Code: replaces the welcome mascot with a blinking pair of grayscale block eyes"
+    }
+  ]
+}
