@@ -46,10 +46,6 @@ To make it the default through settings (for example in dotfiles), add to
 }
 ```
 
-While this repository is private, installing needs read access to it on GitHub
-and a git credential for github.com on the machine (an SSH key, or
-`gh auth login` then `gh auth setup-git`).
-
 ## Tuning
 
 Everything is in `hooks/register.tsx`:
@@ -80,3 +76,7 @@ Check it with `claude plugin validate .`.
 - `hooks/hooks.json`, `hooks/register.tsx`: the hooks module that draws and
   animates the eyes.
 - `types/index.d.ts`: the type contract for the plugin's stored state.
+
+## License
+
+[MIT](LICENSE)
