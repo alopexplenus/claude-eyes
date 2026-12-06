@@ -1,15 +1,11 @@
 # claude-eyes
 
 The `eyes-mascot` plugin: a skin for Claude Code featuring terminal animation
-with a blinking pair of eyes. (Plugin names starting with `claude-` are
-reserved for Anthropic, hence the plugin's name.)
+with a blinking pair of eyes.
+It is inspired by Maxim, the deceptive copilot robot from
+[U Are the Universe](https://www.imdb.com/title/tt19783734/).
 
-It replaces the mascot in Claude Code's welcome logo with two grayscale block
-eyes, 24x8 cells each: domed tops that curve mostly on the outer side, flat
-bottoms, and a gray fade from top to bottom. The eyes blink once when the logo
-appears, then double-blink every 4 seconds until you send your first prompt
-(`/clear` starts them again). The version, model, plan and folder lines stay
-beside the eyes.
+![Claude Code's welcome screen with the blinking block eyes](eyes.png)
 
 Terminal only. Needs a truecolor terminal and about 100 columns for the eyes
 and the text beside them.
